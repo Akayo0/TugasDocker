@@ -1,0 +1,25 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Git
+.git/
+.gitignore
+
+# Antigravity & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project documentation & logs
+README.md
+LAPORAN_TUGAS.md
+*.log
