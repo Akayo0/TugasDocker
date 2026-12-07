@@ -329,10 +329,10 @@
                     if (data.success) {
                         currentInput = String(data.result);
                         displayPrevious.textContent = `${num1} ${getSymbol(op)} ${num2} =`;
+                        displayCurrent.textContent = currentInput;
                         selectedOperator = null;
                         previousInput = '';
                         isCalculated = true;
-                        updateDisplay();
                     } else {
                         displayStatus.textContent = data.error || 'Kesalahan kalkulasi';
                     }
